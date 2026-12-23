@@ -12,7 +12,7 @@ export const featuredProjects: FeaturedProject[] = [
     slug: "WEB_exibition",
     name: "Web Exhibition",
     summary:
-      "Unity WebGL art gallery with Next.js admin CMS, catalog API, and a Three.js exhibition fallback.",
+      "Three.js art gallery with Next.js admin CMS, catalog API, and a walkable WebGL exhibition.",
     repo: "Fox26601/WEB_exibition",
     language: "TypeScript",
     highlight: true,
