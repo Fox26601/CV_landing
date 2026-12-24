@@ -19,6 +19,9 @@ export function AboutSection() {
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
           {site.availability}
         </p>
+        <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+          {site.languages}
+        </p>
       </div>
     </section>
   );

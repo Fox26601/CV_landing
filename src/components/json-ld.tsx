@@ -18,6 +18,7 @@ export function JsonLdPerson() {
       addressCountry: "IL",
     },
     sameAs: [site.githubUrl, site.linkedin],
+    knowsLanguage: ["English", "Russian", "Hebrew"],
   };
 
   return (
