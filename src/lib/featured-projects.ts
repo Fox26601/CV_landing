@@ -21,7 +21,7 @@ export const featuredProjects: FeaturedProject[] = [
     slug: "SYMP",
     name: "SYMP",
     summary:
-      "Go backend service for catalog and checkout plumbing on a creator booking platform.",
+      "ERC-20 on Base with a Vercel waitlist landing, Uniswap pool, and a Go payout service.",
     repo: "Fox26601/SYMP",
     language: "Go",
   },

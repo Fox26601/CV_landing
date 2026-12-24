@@ -140,9 +140,9 @@ export const aiCases: AiCase[] = [
     context: "Product",
     task: "Qualify Telegram and web leads without giving the bot free rein.",
     ai: "Reads catalog and availability via a secret read-only API, holds Calendar slots, pings the owner.",
-    me: "Designed tool boundaries, webhook security, mock fallback, and Render deploy.",
+    me: "Designed tool boundaries, webhook security, mock fallback, and Vercel deploy.",
     result: "Leads move forward; the owner confirms every deal.",
-    stack: ["Gemini", "Telegram", "Render"],
+    stack: ["Gemini", "Telegram", "Vercel"],
     link: "https://github.com/Fox26601/IT-asistant",
   },
 ];

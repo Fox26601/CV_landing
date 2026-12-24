@@ -5,6 +5,7 @@ export const site = {
     "QA since 2019 shipping reliable products — now building games and internal tools, moving toward Forward Deployed engineering.",
   about:
     "I'm moving toward Forward Deployed Engineer work — embedding with users, shipping tightly scoped fixes, and closing the loop from feedback to production.",
+  languages: "Fluent in English and Russian. Basic Hebrew.",
   availability:
     "Open to work — QA, Forward Deployed / product-minded engineering, and game projects · Tel Aviv / remote",
   email: "danila.foxman@gmail.com",
