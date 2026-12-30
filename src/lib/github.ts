@@ -9,6 +9,7 @@ export type GithubRepo = {
   language: string | null;
   stargazers_count: number;
   updated_at: string;
+  pushed_at?: string | null;
   fork: boolean;
 };
 
@@ -79,7 +80,8 @@ export async function getFeaturedProjects(): Promise<{
       summary: featured.summary,
       html_url: remote?.html_url ?? `https://github.com/${featured.repo}`,
       language: remote?.language ?? featured.language ?? null,
-      updated_at: remote?.updated_at ?? null,
+      // updated_at does not follow new commits, so prefer the last push.
+      updated_at: remote?.pushed_at ?? remote?.updated_at ?? null,
       stargazers_count: remote?.stargazers_count ?? 0,
       highlight: featured.highlight,
     };
