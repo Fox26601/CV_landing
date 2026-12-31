@@ -1,13 +1,13 @@
 export const site = {
   name: "Daniil Gorlov",
-  title: "QA · Game Design · Forward Deployed",
+  title: "Full-Stack Developer",
   tagline:
-    "QA since 2019 shipping reliable products — now building games and internal tools, moving toward Forward Deployed engineering.",
+    "Full-stack developer building web applications and products from idea to production, of any complexity and scale.",
   about:
-    "I'm moving toward Forward Deployed Engineer work — embedding with users, shipping tightly scoped fixes, and closing the loop from feedback to production.",
+    "I'm a full-stack developer. I build web applications and products from idea to production, from the interface to the backend, APIs, data, and deployment, and I can take on work of any complexity and scale. From 2019 to 2023 I worked in QA, testing APIs, frontends, and release builds, which shapes how I build and check what I ship. I'm also a game design student at Tiltan College, working with Unity and Unreal.",
   languages: "Fluent in English and Russian. Basic Hebrew.",
   availability:
-    "Open to work — QA, Forward Deployed / product-minded engineering, and game projects · Tel Aviv / remote",
+    "Open to work — full-stack developer roles and web projects · Tel Aviv / remote",
   email: "danila.foxman@gmail.com",
   phone: "+972 50 370 3405",
   linkedin: "https://www.linkedin.com/in/daniilgorlov",
