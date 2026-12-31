@@ -16,7 +16,7 @@ function ProjectsSkeleton() {
         <div className="h-4 w-28 animate-pulse rounded bg-slate-200/80" />
         <div className="mt-4 h-10 w-72 max-w-full animate-pulse rounded bg-slate-200/80" />
         <div className="mt-10 space-y-4">
-          {[0, 1, 2, 3].map((item) => (
+          {[0, 1, 2].map((item) => (
             <div
               key={item}
               className="h-20 animate-pulse rounded-2xl bg-slate-200/60"

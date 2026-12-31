@@ -18,14 +18,6 @@ export const featuredProjects: FeaturedProject[] = [
     highlight: true,
   },
   {
-    slug: "SYMP",
-    name: "SYMP",
-    summary:
-      "ERC-20 on Base with a Vercel waitlist landing, Uniswap pool, and a Go payout service.",
-    repo: "Fox26601/SYMP",
-    language: "Go",
-  },
-  {
     slug: "Unity_multiplayer",
     name: "Unity Multiplayer",
     summary:
