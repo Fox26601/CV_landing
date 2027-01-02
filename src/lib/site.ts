@@ -18,6 +18,19 @@ export const site = {
   resumeFileName: "Daniil_Gorlov_CV.pdf",
   experience: [
     {
+      role: "Private web product",
+      company: "",
+      period: "Mar 2026 – Present",
+      bullets: [
+        "Built a web product as one Go HTTP service, a React and TypeScript web app, and one PostgreSQL database. The same process serves the web app.",
+        "Carried the product through staged rebuilds: a Ruby service, a JSON file store, then Go and PostgreSQL as the source of truth.",
+        "Moved the codebase toward a modular monolith: identity, catalog, media, live, chat, billing, booking, payouts, notifications, and AI in one deploy.",
+        "Shipped the production stack on Render, PostgreSQL, Bunny storage and streaming, and Cloudflare, with payment webhooks and session, CSRF, and captcha checks.",
+        "Used Cursor coding agents with repository rules, then merged that work through pull requests. The product also runs booking and request assistants that escalate unanswered questions to an operator.",
+      ],
+      note: "I cannot name the product because it is in the adult industry and I am under NDA.",
+    },
+    {
       role: "Game Design student",
       company: "Tiltan College, Haifa",
       period: "Sep 2024 – Present",

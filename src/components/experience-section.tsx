@@ -16,15 +16,35 @@ export function ExperienceSection() {
         <ul className="mt-8 divide-y divide-slate-200/80 border-y border-slate-200/80">
           {site.experience.map((item) => (
             <li
-              key={`${item.company}-${item.period}`}
+              key={`${item.role}-${item.period}`}
               className="flex flex-col gap-1 py-4 sm:flex-row sm:items-baseline sm:justify-between sm:gap-8"
             >
               <div>
                 <p className="font-medium text-slate-950">{item.role}</p>
-                <p className="text-sm text-slate-600 sm:text-base">
-                  {item.company}
-                </p>
-                {item.outcome ? (
+                {item.company ? (
+                  <p className="text-sm text-slate-600 sm:text-base">
+                    {item.company}
+                  </p>
+                ) : null}
+                {"bullets" in item && item.bullets ? (
+                  <ul className="mt-2 max-w-2xl space-y-1.5 text-sm leading-relaxed text-slate-600">
+                    {item.bullets.map((bullet) => (
+                      <li key={bullet} className="flex gap-3">
+                        <span
+                          className="mt-2 size-1.5 shrink-0 rounded-full bg-teal-700"
+                          aria-hidden
+                        />
+                        <span>{bullet}</span>
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
+                {"note" in item && item.note ? (
+                  <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600">
+                    {item.note}
+                  </p>
+                ) : null}
+                {"outcome" in item && item.outcome ? (
                   <p className="mt-1 max-w-2xl text-sm leading-relaxed text-slate-600">
                     {item.outcome}
                   </p>
