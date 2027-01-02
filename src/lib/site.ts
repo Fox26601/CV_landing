@@ -22,7 +22,7 @@ export const site = {
       company: "",
       period: "Mar 2026 – Present",
       bullets: [
-        "Built a web product as one Go HTTP service, a React and TypeScript single-page app, and one PostgreSQL database. The same process serves the SPA.",
+        "Built a web product as one Go HTTP service, a React and TypeScript web app, and one PostgreSQL database. The same process serves the SPA.",
         "Carried the product through staged rebuilds: a Ruby service, a JSON file store, then Go and PostgreSQL as the source of truth.",
         "Moved the codebase toward a modular monolith: identity, catalog, media, live, chat, billing, booking, payouts, notifications, and AI in one deploy.",
         "Shipped the production stack on Render, PostgreSQL, Bunny storage and streaming, and Cloudflare, with payment webhooks and session, CSRF, and captcha checks.",
